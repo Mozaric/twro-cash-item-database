@@ -12736,5 +12736,49 @@
     "period_end": null,
     "publish_date": "2026-11-09 16:30",
     "analyzed_at": "2026-11-12T14:33:57.958410+00:00"
+  },
+  {
+    "notice_id": 219648,
+    "notice_title": "2026/11/24(二)維護開機公告",
+    "source_url": "https://ro.gnjoy.com.tw/Notice/Notice_View?id=219648",
+    "channel_type": "無",
+    "channel_name": null,
+    "period_start": null,
+    "period_end": null,
+    "publish_date": "2026-11-24 14:40",
+    "analyzed_at": "2026-11-25T19:34:25.991699+00:00"
+  },
+  {
+    "notice_id": 219640,
+    "notice_title": "2026/11/24(二)維護關機公告",
+    "source_url": "https://ro.gnjoy.com.tw/Notice/Notice_View?id=219640",
+    "channel_type": "無",
+    "channel_name": null,
+    "period_start": null,
+    "period_end": null,
+    "publish_date": "2026-11-23 16:30",
+    "analyzed_at": "2026-11-25T19:34:47.520493+00:00"
+  },
+  {
+    "notice_id": 219623,
+    "notice_title": "2026/11/17(二)維護開機公告",
+    "source_url": "https://ro.gnjoy.com.tw/Notice/Notice_View?id=219623",
+    "channel_type": "轉蛋",
+    "channel_name": "202611月轉蛋Ⅱ",
+    "period_start": "2026-11-17 00:00",
+    "period_end": "2026-12-01 23:59",
+    "publish_date": "2026-11-17 15:40",
+    "analyzed_at": "2026-11-25T19:34:53.820108+00:00"
+  },
+  {
+    "notice_id": 219618,
+    "notice_title": "2026/11/17(二)維護關機公告",
+    "source_url": "https://ro.gnjoy.com.tw/Notice/Notice_View?id=219618",
+    "channel_type": "無",
+    "channel_name": null,
+    "period_start": null,
+    "period_end": null,
+    "publish_date": "2026-11-16 16:30",
+    "analyzed_at": "2026-11-25T19:35:15.663111+00:00"
   }
 ]
