@@ -12780,5 +12780,60 @@
     "period_end": null,
     "publish_date": "2026-11-16 16:30",
     "analyzed_at": "2026-11-25T19:35:15.663111+00:00"
+  },
+  {
+    "notice_id": 219740,
+    "notice_title": "2026 RO 冒險家見面會｜提問 Q&A",
+    "source_url": "https://ro.gnjoy.com.tw/Notice/Notice_View?id=219740",
+    "channel_type": "無",
+    "channel_name": null,
+    "period_start": null,
+    "period_end": null,
+    "publish_date": "2026-12-08 14:40",
+    "analyzed_at": "2026-12-10T07:09:24.584157+00:00"
+  },
+  {
+    "notice_id": 219739,
+    "notice_title": "2026/12/08(二)維護開機公告",
+    "source_url": "https://ro.gnjoy.com.tw/Notice/Notice_View?id=219739",
+    "channel_type": "無",
+    "channel_name": null,
+    "period_start": null,
+    "period_end": null,
+    "publish_date": "2026-12-08 14:40",
+    "analyzed_at": "2026-12-10T07:09:46.247584+00:00"
+  },
+  {
+    "notice_id": 219728,
+    "notice_title": "2026/12/08(二)維護關機公告",
+    "source_url": "https://ro.gnjoy.com.tw/Notice/Notice_View?id=219728",
+    "channel_type": "無",
+    "channel_name": null,
+    "period_start": null,
+    "period_end": null,
+    "publish_date": "2026-12-07 16:30",
+    "analyzed_at": "2026-12-10T07:10:08.225219+00:00"
+  },
+  {
+    "notice_id": 219699,
+    "notice_title": "2026/12/01(二)維護開機公告",
+    "source_url": "https://ro.gnjoy.com.tw/Notice/Notice_View?id=219699",
+    "channel_type": "轉蛋",
+    "channel_name": "202612月轉蛋Ⅰ",
+    "period_start": "2026-12-01 00:00",
+    "period_end": "2026-12-15 23:59",
+    "publish_date": "2026-12-01 14:00",
+    "analyzed_at": "2026-12-10T07:10:14.723199+00:00"
+  },
+  {
+    "notice_id": 219680,
+    "notice_title": "2026/12/01(二)維護關機公告",
+    "source_url": "https://ro.gnjoy.com.tw/Notice/Notice_View?id=219680",
+    "channel_type": "無",
+    "channel_name": null,
+    "period_start": null,
+    "period_end": null,
+    "publish_date": "2026-11-30 16:30",
+    "analyzed_at": "2026-12-10T07:10:36.088311+00:00"
   }
 ]
