@@ -74506,5 +74506,607 @@
     "probability": "0.005%",
     "acquire_condition": "",
     "scraped_at": "2026-12-10T07:10:14.720200+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "終極料理[轉蛋專用]",
+    "probability": "100.000%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "轉蛋票根券",
+    "probability": "100.000%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "擴音器[轉蛋專用]",
+    "probability": "10.850%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "免掉啪證書[轉蛋專用]",
+    "probability": "10.850%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "隨地倉庫使用券[轉蛋專用]",
+    "probability": "10.850%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "魔力藥水",
+    "probability": "10.850%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "揮擊藥水",
+    "probability": "10.850%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "戰神蒂爾之祝福[轉蛋專用]",
+    "probability": "9.050%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "速度增強藥劑",
+    "probability": "9.050%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "力量防護卷軸",
+    "probability": "9.050%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "天雪花",
+    "probability": "6.575%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子附魔能源石",
+    "probability": "2.000%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "特性增強藥劑",
+    "probability": "2.000%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "真力量防護卷軸",
+    "probability": "2.000%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "忽克連影子精煉鎚",
+    "probability": "1.050%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "圓月之力",
+    "probability": "1.070%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "自然之力",
+    "probability": "1.070%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子四轉&上位職業屬性箱",
+    "probability": "0.210%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子四轉&上位職業屬性咒語",
+    "probability": "0.210%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子四轉&上位技能屬性箱",
+    "probability": "0.210%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子四轉&上位技能屬性咒語",
+    "probability": "0.210%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "(服飾)爆米花禮物箱",
+    "probability": "0.175%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "忽克連影子精煉鎚",
+    "probability": "0.175%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "強力精華球",
+    "probability": "0.175%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子附魔能源石3個箱子",
+    "probability": "0.175%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "強烈靈魂精髓",
+    "probability": "0.150%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "服飾附魔移植券",
+    "probability": "0.125%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "時間裂縫武器精煉錘",
+    "probability": "0.110%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "忽克連影子精煉鎚",
+    "probability": "0.075%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "附魔票",
+    "probability": "0.075%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "(服飾)卡崙寶寶後背包",
+    "probability": "0.075%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子魔法大師鎧甲",
+    "probability": "0.075%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子魔法大師戰靴",
+    "probability": "0.075%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子魔法大師耳環",
+    "probability": "0.075%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "影子魔法大師墜子",
+    "probability": "0.075%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "曼妙自然之力斗篷",
+    "probability": "0.045%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "[精煉+9]影子機甲神匠鎧甲",
+    "probability": "0.035%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "[精煉+9]影子機甲神匠戰靴",
+    "probability": "0.035%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "[精煉+9]影子機甲神匠耳環",
+    "probability": "0.035%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "[精煉+9]影子機甲神匠墜子",
+    "probability": "0.035%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "附魔票3入禮券",
+    "probability": "0.030%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "月蝕守護之心",
+    "probability": "0.030%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "能量結晶(曼妙自然之力)",
+    "probability": "0.025%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "[精煉+9]影子強力暴擊鎧甲",
+    "probability": "0.020%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "[精煉+9]影子強力暴擊戰靴",
+    "probability": "0.020%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "魔力之星",
+    "probability": "0.020%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "魔力星陣",
+    "probability": "0.020%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "月之護符",
+    "probability": "0.015%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "伊美樂心臟能量石",
+    "probability": "0.010%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "闇●劍士 賽尼亞卡片",
+    "probability": "0.005%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219787,
+    "item_name": "汙染蜘蛛女王卡片",
+    "probability": "0.005%",
+    "acquire_condition": "",
+    "scraped_at": "2026-12-19T14:51:51.726789+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "綿綿島貓食罐頭*1 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』每日累積消費達500",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "蒟蒻果凍[活動專用]*10 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』每日累積消費達500",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "世界地圖移動券*10 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』每日累積消費達500",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "提要經驗值倍增書*8 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』活動期間內累積消費達3000",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "超黏掉寶率倍增糖*8 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』活動期間內累積消費達3000",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "忽克連影子精煉鎚*2 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』活動期間內累積消費達3000",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "獎勵",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』活動期間內累積消費達3000，多選一－累積消費滿 3,000 Cash 加碼獎勵",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "2027 限定桌曆",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』活動期間內累積消費達3000，多選一－累積消費滿 3,000 Cash 加碼獎勵",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "贈品寄送",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』活動期間內累積消費達3000，多選一－累積消費滿 3,000 Cash 加碼獎勵",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "實體紀念卡兌換禮",
+    "probability": null,
+    "acquire_condition": "消費期間：2026/12/15 00:00 ～ 2026/12/21 23:59 累積消費滿 3,000 Cash 即可取得兌換資格。 兌換期間：2026/12/22 12:00 ～ 2026/12/28 23:59 限量1,500份，先到先得，兌完為止！ 消費達標並不代表保證獲得贈品，請於兌換期間內完成兌換。 【點此前往兌換】",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "現場加碼抽獎",
+    "probability": null,
+    "acquire_condition": "消費期間：2026/12/15 00:00 ～ 2026/12/21 23:59 累積消費滿 3,000 Cash 即可取得兌換資格。 兌換期間：2026/12/22 12:00 ～ 2026/12/28 23:59 限量1,500份，先到先得，兌完為止！ 消費達標並不代表保證獲得贈品，請於兌換期間內完成兌換。 【點此前往兌換】",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "(服飾)強化石箱子38*2 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』活動期間內累積消費達6000",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "(服飾)強化石箱子39*2 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』活動期間內累積消費達6000",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "忽克連影子精煉鎚*4 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』活動期間內累積消費達6000",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "高級經驗值倍增書*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合A",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "超黏掉寶率倍增糖1小時*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合A",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "影子潛力突破手套 *1 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合A",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "高級經驗值倍增書*5 ( (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合B",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "超黏掉寶率倍增糖1小時*5 ( (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合B",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "影子潛力突破神盾*1 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合B",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "高級經驗值倍增書*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合C",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "超黏掉寶率倍增糖1小時*5 ( (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合C",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "魔星石 *1 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合C",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "高級經驗值倍增書*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合D",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "超黏掉寶率倍增糖1小時*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合D",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "繽紛結晶戒指 [1] *1 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合D",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "高級經驗值倍增書*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合E",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "超黏掉寶率倍增糖1小時*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合E",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "影子潛力突破耳環 *1 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合E",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "高級經驗值倍增書*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合F",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "超黏掉寶率倍增糖1小時*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合F",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "影子潛力突破墜子 *1 ( 贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合F",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "高級經驗值倍增書*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合G",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "超黏掉寶率倍增糖1小時*5 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合G",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
+  },
+  {
+    "notice_id": 219785,
+    "item_name": "奧林帕斯墜子 [1] *1 (贈品)",
+    "probability": null,
+    "acquire_condition": "『單一伺服器』累積消費達12000獎勵 (可從組合A至G合計7組中，自行選擇領取一組)，多選一－組合G",
+    "scraped_at": "2026-12-19T14:51:52.020356+00:00"
   }
 ]
